@@ -1,0 +1,45 @@
+
+*.md
+!/readme.md
+!/README.md
+
+*.md
+!/readme.md
+!/README.md
+
+
+# Backend
+venv/
+
+backend/venv/
+backend/__pycache__/
+backend/.env
+backend/.pytest_cache/
+backend/data/
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+frontend/.env.*.local
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+

@@ -1,0 +1,21 @@
+# This file defines code ownership and auto-assignment of PRs
+
+# Global owners
+* @your-username
+
+# Backend owners
+/backend/ @your-username
+
+# Frontend owners
+/frontend/ @your-username
+
+# Documentation owners
+*.md @your-username
+/docs/ @your-username
+
+# GitHub configuration
+/.github/ @your-username
+
+# Docker configuration
+/docker* @your-username
+Dockerfile @your-username

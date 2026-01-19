@@ -1,0 +1,30 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [
+    "config:base",
+    ":dependencyDashboard",
+    ":semanticCommits"
+  ],
+  "python": {
+    "enabled": true
+  },
+  "npm": {
+    "enabled": true
+  },
+  "docker": {
+    "enabled": true
+  },
+  "schedule": [
+    "before 3am on Monday"
+  ],
+  "reviewers": [
+    "your-username"
+  ],
+  "labels": [
+    "dependencies"
+  ],
+  "automerge": false,
+  "major": {
+    "enabled": false
+  }
+}
